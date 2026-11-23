@@ -64,14 +64,9 @@
       <canvas class="gears" id="gears" aria-hidden="true"></canvas>
     </header>
 
-    <!-- ══ ABOUT ME ══ -->
-    <p>
-      Hello, and welcome to my site! I'm a student at Horace Mann School in New York, class of 2028,
-      and this is where I keep the things I build. At school I'm co-captain of FRC Team 5806, our
-      FIRST Robotics team, co-lead the Engineering Research Club, and co-founded the Horace Mann
-      Broadcasting Network. When I'm not building, you'll find me into photography, running,
-      lacrosse, cello and cooking, or working on the projects outlined below!
-    </p>
+    <!-- ══ ABOUT ME ══ The text comes from content.js — change it on the editor page (edit.html). -->
+    <p id="about"></p>
+    <noscript><p>This part of the site needs JavaScript turned on.</p></noscript>
 
     <!-- ══ LINKS ══ -->
     <ul class="links subtitle">
@@ -93,121 +88,29 @@
         Resume</a></li>
     </ul>
 
-    <!-- ══ COURSEWORK ══
-         The home page shows a handful; the full list lives in coursework.html.
-         To add a box, copy one <li>…</li> block. Lines: <h3> title, <p> where, <p class="small"> note.
-         Add class="long" to the <h3> when a title is too long to fit (roughly 17+ letters).
-         Grades are deliberately left off this site. -->
+    <!-- ══ COURSEWORK, CLUBS, PROJECTS ══
+         The boxes in these sections are filled in from content.js when the page loads.
+         To add, change, reorder or remove them, use the editor page (edit.html) — no code needed.
+         A section with nothing in it hides itself. -->
     <section id="coursework" aria-labelledby="coursework-heading">
       <h2 id="coursework-heading">Coursework</h2>
-      <ul class="row">
-        <li><div class="box">
-          <h3 class="long">Engineering Seminar</h3>
-          <p>Horace Mann CMPE 436</p>
-          <p class="small">Grade 11 · in progress, 2026–27.</p>
-        </div></li>
-        <li><div class="box">
-          <h3 class="long">Mechanical Engineering &amp; Automation</h3>
-          <p>Horace Mann CMPE 326</p>
-          <p class="small">Grade 10 · 2025–26.</p>
-        </div></li>
-        <li><div class="box">
-          <h3 class="long">Introduction to Engineering</h3>
-          <p>Horace Mann CMPE 215</p>
-          <p class="small">Grade 9 · 2024–25.</p>
-        </div></li>
-        <li><div class="box">
-          <h3>AP Statistics</h3>
-          <p>AP exam</p>
-          <p class="small">Scored a 5.</p>
-        </div></li>
-        <li><div class="box">
-          <h3 class="long">AP Computer Science A</h3>
-          <p>AP exam</p>
-          <p class="small">Studying for it now.</p>
-        </div></li>
-        <li><div class="box">
-          <h3>Physics</h3>
-          <p>Horace Mann SCI 311</p>
-          <p class="small">Grade 11 · in progress, 2026–27.</p>
-        </div></li>
-        <li><div class="box">
-          <h3 class="long">Precalculus with Theory</h3>
-          <p>Horace Mann MATH 410</p>
-          <p class="small">Grade 11 · in progress, 2026–27.</p>
-        </div></li>
-      </ul>
+      <ul class="row" id="coursework-list"></ul>
       <p class="center small"><a class="mark" href="coursework.html">(see all)</a></p>
     </section>
 
-    <!-- ══ CLUBS ══
-         A box that links somewhere uses <a class="box" href="…">; one that doesn't uses <div class="box">. -->
     <section id="clubs" aria-labelledby="clubs-heading">
       <h2 id="clubs-heading">Clubs</h2>
-      <ul class="row">
-        <li><a class="box" href="https://www.thebluealliance.com/team/5806" target="_blank" rel="noopener">
-          <h3>FRC Team 5806</h3>
-          <p>Co-Captain</p>
-          <p class="small">Horace Mann's FIRST Robotics Competition team.</p>
-        </a></li>
-        <li><div class="box">
-          <h3 class="long">Engineering Research Club</h3>
-          <p>Co-Leader</p>
-        </div></li>
-        <li><div class="box">
-          <h3 class="long">HM Broadcasting Network</h3>
-          <p>Co-Founder</p>
-        </div></li>
-      </ul>
+      <ul class="row" id="clubs-list"></ul>
     </section>
 
-    <!-- ══ PROJECTS ══
-         Each box links to a page in the work/ folder. To add a project:
-           1. Copy one of the files in work/ and rename it (e.g. work/my-project.html), then edit it.
-           2. Copy one <li>…</li> block below and point its href at the new file.
-         To show a picture in a box, add this line under the tags line:
-           <img src="media/projects/my-project/cover.jpg" alt="What the picture shows" loading="lazy"> -->
     <section id="work" aria-labelledby="work-heading">
       <h2 id="work-heading">Project Highlight</h2>
-      <ul class="grid">
-        <li><a class="box" href="work/frc-2026-robot.html">
-          <h3>FRC 2026 competition robot</h3>
-          <p>Fusion 360 · Waterjet · CNC mill</p>
-          <p class="small">Mechanism design in Fusion 360, fabrication on the waterjet and 2-axis mill, and iteration through a full FIRST Robotics build season. <span class="mark">Learn More...</span></p>
-        </a></li>
-        <li><a class="box" href="work/5806-scouting-app.html">
-          <h3>5806 Scouting</h3>
-          <p>TypeScript · Next.js · React</p>
-          <p class="small">Match-scouting web app for FRC Team 5806 — collect match data from the stands, then rank teams for alliance selection. <span class="mark">Learn More...</span></p>
-        </a></li>
-        <li><a class="box" href="work/frc-teamboard.html">
-          <h3>FRC Teamboard</h3>
-          <p>Next.js · Prisma · Postgres</p>
-          <p class="small">Team-operations dashboard for a 35-person robotics team — task boards, pit maps and live match queueing in one place. <span class="mark">Learn More...</span></p>
-        </a></li>
-        <li><a class="box" href="work/planner.html">
-          <h3>Planner</h3>
-          <p>TypeScript · Next.js</p>
-          <p class="small">A personal school planner web app for assignments, deadlines and class schedules. <span class="mark">Learn More...</span></p>
-        </a></li>
-      </ul>
+      <ul class="grid" id="work-list"></ul>
     </section>
 
-    <!-- ══ MORE PROJECTS ══ Same boxes as above. -->
     <section id="more-work" aria-labelledby="more-work-heading">
       <h2 id="more-work-heading">More Projects</h2>
-      <ul class="grid">
-        <li><a class="box" href="work/usaco.html">
-          <h3>USACO solutions</h3>
-          <p>Java · Algorithms · Competitive programming</p>
-          <p class="small">Algorithmic problem solutions for the USA Computing Olympiad, written in Java. <span class="mark">Learn More...</span></p>
-        </a></li>
-        <li><a class="box" href="work/python-games.html">
-          <h3>Python games</h3>
-          <p>Python · Game AI · Simulation</p>
-          <p class="small">Tic-Tac-Toe with an unbeatable AI, an interactive Conway's Game of Life, and Hangman — the first programs I finished. <span class="mark">Learn More...</span></p>
-        </a></li>
-      </ul>
+      <ul class="grid" id="more-work-list"></ul>
     </section>
 
   </main>
@@ -231,6 +134,8 @@
   "affiliation": { "@type": "EducationalOrganization", "name": "Horace Mann School" }
 }
 </script>
+<script src="content.js"></script>
+<script src="site.js"></script>
 <script src="gears.js"></script>
 </body>
 </html>
